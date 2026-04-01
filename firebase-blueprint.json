@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Game": {
+      "title": "Game",
+      "description": "A game or app uploaded by the user.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "downloadUrl": { "type": "string" },
+        "categories": { "type": "array", "items": { "type": "string" } },
+        "price": { "type": "string" },
+        "notice": { "type": "string" },
+        "rating": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "description", "imageUrl", "downloadUrl", "category"]
+    }
+  },
+  "firestore": {
+    "games": {
+      "schema": "Game",
+      "description": "Collection of games and apps."
+    }
+  }
+}
